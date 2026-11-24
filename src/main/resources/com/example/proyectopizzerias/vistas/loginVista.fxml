@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane prefHeight="420.0" prefWidth="400.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.proyectopizzerias.controllers.loginController">
+   <children>
+      <ImageView fitHeight="150.0" fitWidth="200.0" layoutX="125.0" layoutY="14.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@images/pizzalogo.png" />
+         </image></ImageView>
+      <Label layoutX="85.0" layoutY="192.0" text="Usuario">
+         <font>
+            <Font size="18.0" />
+         </font></Label>
+      <TextField layoutX="174.0" layoutY="193.0" />
+      <Label layoutX="70.0" layoutY="253.0" text="Contraseña">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Label>
+      <TextField layoutX="174.0" layoutY="254.0" />
+      <Button layoutX="72.0" layoutY="339.0" mnemonicParsing="false" text="Iniciar Sesion" />
+      <Button layoutX="249.0" layoutY="339.0" mnemonicParsing="false" text="Registrarse" />
+   </children>
+</AnchorPane>
