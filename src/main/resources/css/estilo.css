@@ -1,0 +1,10 @@
+#vBox{
+    -fx-background-color: #000000;
+}
+
+.botones {
+    -fx-background-color: transparent;
+    -fx-text-fill: white;
+    -fx-font-size: 12px;
+    -fx-cursor: hand;
+}
