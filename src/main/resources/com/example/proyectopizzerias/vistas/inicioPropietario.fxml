@@ -27,20 +27,35 @@
             <Insets />
          </StackPane.margin>
          <center>
-            <AnchorPane prefHeight="346.0" prefWidth="362.0" BorderPane.alignment="CENTER">
+            <AnchorPane fx:id="contenedorInterno" prefHeight="346.0" prefWidth="362.0" BorderPane.alignment="CENTER">
                <BorderPane.margin>
                   <Insets left="100.0" />
                </BorderPane.margin>
                <children>
                   <Label layoutX="38.0" layoutY="29.0" text="Bienvenido propietario" />
-                  <HBox layoutX="-1.0" layoutY="73.0" prefHeight="145.0" prefWidth="496.0">
+                  <HBox layoutX="2.0" layoutY="73.0" prefHeight="145.0" prefWidth="498.0">
                      <children>
-                        <VBox maxWidth="1.7976931348623157E308" prefHeight="145.0" prefWidth="0.0" HBox.hgrow="ALWAYS" />
-                        <VBox layoutX="10.0" layoutY="10.0" maxWidth="1.7976931348623157E308" prefHeight="145.0" prefWidth="0.0" HBox.hgrow="ALWAYS" />
-                        <VBox layoutX="112.0" layoutY="10.0" maxWidth="1.7976931348623157E308" prefHeight="145.0" prefWidth="0.0" HBox.hgrow="ALWAYS" />
-                        <VBox layoutX="214.0" layoutY="10.0" maxWidth="1.7976931348623157E308" prefHeight="145.0" prefWidth="0.0" HBox.hgrow="ALWAYS" />
-                     </children>
-                  </HBox>
+                        <VBox alignment="TOP_CENTER" layoutX="10.0" layoutY="10.0" maxWidth="1.7976931348623157E308" prefHeight="145.0" prefWidth="0.0" HBox.hgrow="ALWAYS">
+                           <children>
+                              <Label alignment="CENTER" text="Pizzas" />
+                           </children></VBox>
+
+                        <VBox alignment="TOP_CENTER" layoutX="10.0" layoutY="10.0" maxWidth="1.7976931348623157E308" prefHeight="145.0" prefWidth="0.0" HBox.hgrow="ALWAYS">
+                           <children>
+                              <Label alignment="CENTER" text="Clientes" />
+                           </children>
+                        </VBox>
+                        <VBox alignment="TOP_CENTER" layoutX="10.0" layoutY="10.0" maxWidth="1.7976931348623157E308" prefHeight="145.0" prefWidth="0.0" HBox.hgrow="ALWAYS">
+                           <children>
+                              <Label alignment="CENTER" text="Pedidos" />
+                           </children>
+                        </VBox>
+                        <VBox alignment="TOP_CENTER" layoutX="258.0" layoutY="10.0" maxWidth="1.7976931348623157E308" prefHeight="145.0" prefWidth="0.0" HBox.hgrow="ALWAYS">
+                           <children>
+                              <Label alignment="CENTER" text="Disponible" />
+                           </children>
+                        </VBox>
+                     </children></HBox>
                </children></AnchorPane>
          </center>
       </BorderPane>
@@ -53,7 +68,7 @@
                <VBox.margin>
                   <Insets bottom="15.0" />
                </VBox.margin></Button>
-            <Button mnemonicParsing="false" styleClass="botones" text="Pizzas">
+            <Button mnemonicParsing="false" onAction="#ventanaPizzas" styleClass="botones" text="Pizzas">
                <VBox.margin>
                   <Insets bottom="15.0" />
                </VBox.margin></Button>
