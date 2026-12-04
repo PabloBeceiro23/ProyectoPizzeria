@@ -3,9 +3,15 @@
 <?import javafx.scene.control.*?>
 <?import javafx.scene.layout.*?>
 
-
 <AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.proyectopizzerias.controllers.pizzasPropietarioController">
    <children>
-      <Button layoutX="230.0" layoutY="166.0" mnemonicParsing="false" text="Button" />
+      <Label layoutX="63.0" layoutY="55.0" text="Gestion de pizzas" />
+      <TableView layoutX="63.0" layoutY="100.0" prefHeight="222.0" prefWidth="474.0">
+        <columns>
+          <TableColumn prefWidth="75.0" text="C1" />
+          <TableColumn prefWidth="75.0" text="C2" />
+        </columns>
+      </TableView>
+      <Button layoutX="456.0" layoutY="51.0" mnemonicParsing="false" text="Nueva pizza" />
    </children>
 </AnchorPane>

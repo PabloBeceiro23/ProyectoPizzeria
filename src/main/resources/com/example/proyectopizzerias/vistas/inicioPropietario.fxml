@@ -4,7 +4,7 @@
 <?import javafx.scene.control.*?>
 <?import javafx.scene.layout.*?>
 
-<StackPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" stylesheets="@../../../../css/estilo.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.proyectopizzerias.controllers.inicioPropietarioController">
+<StackPane prefHeight="400.0" prefWidth="600.0" stylesheets="@../../../../css/estilo.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.proyectopizzerias.controllers.inicioPropietarioController">
    <children>
       <BorderPane prefHeight="200.0" prefWidth="200.0">
          <top>
@@ -27,7 +27,7 @@
             <Insets />
          </StackPane.margin>
          <center>
-            <AnchorPane fx:id="contenedorInterno" prefHeight="346.0" prefWidth="362.0" BorderPane.alignment="CENTER">
+            <AnchorPane fx:id="contenedorInterno" minHeight="0.0" minWidth="0.0" prefHeight="346.0" prefWidth="362.0" BorderPane.alignment="CENTER">
                <BorderPane.margin>
                   <Insets left="100.0" />
                </BorderPane.margin>
@@ -64,7 +64,7 @@
             <Insets left="13.0" top="50.0" />
          </padding>
          <children>
-            <Button mnemonicParsing="false" styleClass="botones" stylesheets="@../../../../css/estilo.css" text="Inicio">
+            <Button mnemonicParsing="false" onAction="#ventanaInicio" styleClass="botones" stylesheets="@../../../../css/estilo.css" text="Inicio">
                <VBox.margin>
                   <Insets bottom="15.0" />
                </VBox.margin></Button>
@@ -72,19 +72,24 @@
                <VBox.margin>
                   <Insets bottom="15.0" />
                </VBox.margin></Button>
-            <Button layoutX="23.0" layoutY="115.0" mnemonicParsing="false" styleClass="botones" text="Clientes">
+            <Button layoutX="23.0" layoutY="115.0" mnemonicParsing="false" onAction="#ventanaClientes" styleClass="botones" text="Clientes">
                <VBox.margin>
                   <Insets bottom="15.0" />
                </VBox.margin></Button>
-            <Button layoutX="23.0" layoutY="141.0" mnemonicParsing="false" styleClass="botones" text="Top Clientes">
+            <Button layoutX="23.0" layoutY="141.0" mnemonicParsing="false" onAction="#ventanaTopClientes" styleClass="botones" text="Top Clientes">
                <VBox.margin>
                   <Insets bottom="15.0" />
                </VBox.margin></Button>
-            <Button layoutX="23.0" layoutY="166.0" mnemonicParsing="false" styleClass="botones" text="Pedidos">
+            <Button layoutX="23.0" layoutY="166.0" mnemonicParsing="false" onAction="#ventanaPedidos" styleClass="botones" text="Pedidos">
                <VBox.margin>
                   <Insets bottom="15.0" />
                </VBox.margin></Button>
-            <Button layoutX="23.0" layoutY="191.0" mnemonicParsing="false" styleClass="botones" text="Cerrar sesion">
+            <Button layoutX="23.0" layoutY="223.0" mnemonicParsing="false" onAction="#ventanaPerfil" styleClass="botones" text="Mi perfil">
+               <VBox.margin>
+                  <Insets bottom="15.0" />
+               </VBox.margin>
+            </Button>
+            <Button fx:id="cerrarSesionBoton" layoutX="23.0" layoutY="191.0" mnemonicParsing="false" onAction="#cerrarSesion" styleClass="botones" text="Cerrar sesion">
                <VBox.margin>
                   <Insets />
                </VBox.margin></Button>

@@ -1,4 +1,4 @@
-package com.example.proyectopizzerias;
+package com.example.proyectopizzerias.util;
 
 import java.sql.Connection;
 import java.sql.DriverManager;
@@ -7,7 +7,7 @@ import java.sql.SQLException;
 public class ConexionBBDD {
     private final String USER = "root";
     private final String PWD = "root";
-    private final String URL = "jdbc:mysql://localhost:3306/tienda";
+    private final String URL = "jdbc:mysql://localhost:3306/bella_pizza";
 
     public Connection abrirConexion() {
 
