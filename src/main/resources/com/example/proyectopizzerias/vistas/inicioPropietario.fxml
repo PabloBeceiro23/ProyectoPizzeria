@@ -31,32 +31,7 @@
                <BorderPane.margin>
                   <Insets left="100.0" />
                </BorderPane.margin>
-               <children>
-                  <Label layoutX="38.0" layoutY="29.0" text="Bienvenido propietario" />
-                  <HBox layoutX="2.0" layoutY="73.0" prefHeight="145.0" prefWidth="498.0">
-                     <children>
-                        <VBox alignment="TOP_CENTER" layoutX="10.0" layoutY="10.0" maxWidth="1.7976931348623157E308" prefHeight="145.0" prefWidth="0.0" HBox.hgrow="ALWAYS">
-                           <children>
-                              <Label alignment="CENTER" text="Pizzas" />
-                           </children></VBox>
-
-                        <VBox alignment="TOP_CENTER" layoutX="10.0" layoutY="10.0" maxWidth="1.7976931348623157E308" prefHeight="145.0" prefWidth="0.0" HBox.hgrow="ALWAYS">
-                           <children>
-                              <Label alignment="CENTER" text="Clientes" />
-                           </children>
-                        </VBox>
-                        <VBox alignment="TOP_CENTER" layoutX="10.0" layoutY="10.0" maxWidth="1.7976931348623157E308" prefHeight="145.0" prefWidth="0.0" HBox.hgrow="ALWAYS">
-                           <children>
-                              <Label alignment="CENTER" text="Pedidos" />
-                           </children>
-                        </VBox>
-                        <VBox alignment="TOP_CENTER" layoutX="258.0" layoutY="10.0" maxWidth="1.7976931348623157E308" prefHeight="145.0" prefWidth="0.0" HBox.hgrow="ALWAYS">
-                           <children>
-                              <Label alignment="CENTER" text="Disponible" />
-                           </children>
-                        </VBox>
-                     </children></HBox>
-               </children></AnchorPane>
+            </AnchorPane>
          </center>
       </BorderPane>
       <VBox id="vBox" fx:id="drawer" maxWidth="-Infinity" prefHeight="200.0" prefWidth="100.0" stylesheets="@../../../../css/estilo.css" StackPane.alignment="TOP_LEFT">

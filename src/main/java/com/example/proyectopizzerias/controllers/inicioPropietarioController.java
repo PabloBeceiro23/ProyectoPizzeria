@@ -24,6 +24,12 @@ public class inicioPropietarioController {
     @FXML
     private Button cerrarSesionBoton;
 
+    // se carga el anchor pane interno con los datos de las consultas sql del menu principal
+    @FXML
+    public void initialize() {
+        cargarVista("/com/example/proyectopizzerias/vistas/contenidoInicioPropietario.fxml");
+    }
+
 
     public void mostrarDrawer(ActionEvent actionEvent) {
         boolean mostrar = !drawer.isVisible();
