@@ -1,11 +1,14 @@
 package com.example.proyectopizzerias.dao;
 
+import com.example.proyectopizzerias.model.Usuario;
 import com.example.proyectopizzerias.util.ConexionBBDD;
 
 import java.sql.Connection;
 import java.sql.PreparedStatement;
 import java.sql.ResultSet;
 import java.sql.SQLException;
+import java.util.ArrayList;
+import java.util.List;
 
 public class ClientesDAO {
     public int contarClientesActivos() {
@@ -24,5 +27,33 @@ public class ClientesDAO {
             e.printStackTrace();
             return 0;
         }
+    }
+
+    public ArrayList<Usuario> listarUsuarios() {
+        String sql = "SELECT id, nombre, usuario, email, password, tipo, activo FROM usuarios ORDER BY id ASC";
+        ArrayList<Usuario> lista = new ArrayList<>();
+
+        try (Connection conn = new ConexionBBDD().abrirConexion();
+             PreparedStatement ps = conn.prepareStatement(sql);
+             ResultSet rs = ps.executeQuery()) {
+
+            while (rs.next()) {
+                Usuario u = new Usuario();
+                u.setId(rs.getInt("id"));
+                u.setNombre(rs.getString("nombre"));
+                u.setUsuario(rs.getString("usuario"));
+                u.setEmail(rs.getString("email"));
+                u.setPassword(rs.getString("password"));
+                u.setTipo(rs.getString("tipo"));
+                u.setActivo(rs.getBoolean("activo"));
+
+                lista.add(u);
+            }
+
+        } catch (SQLException e) {
+            throw new RuntimeException("Error al listar los usuarios", e);
+        }
+
+        return lista;
     }
 }
