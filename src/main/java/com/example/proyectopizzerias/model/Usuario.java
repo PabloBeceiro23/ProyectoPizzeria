@@ -9,6 +9,21 @@ public class Usuario {
     private String tipo;
     private boolean activo;
 
+    public Usuario() {
+
+    }
+
+    public Usuario(int id, String nombre, String usuario, String email,
+                   String password, String tipo, boolean activo) {
+        this.id = id;
+        this.nombre = nombre;
+        this.usuario = usuario;
+        this.email = email;
+        this.password = password;
+        this.tipo = tipo;
+        this.activo = activo;
+    }
+
     public int getId() {
         return id;
     }

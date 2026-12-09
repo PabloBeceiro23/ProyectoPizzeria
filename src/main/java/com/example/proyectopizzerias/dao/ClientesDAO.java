@@ -30,6 +30,32 @@ public class ClientesDAO {
         }
     }
 
+    public ArrayList<Usuario> listarClientes() {
+        ArrayList<Usuario> lista = new ArrayList<>();
+        String sql = "SELECT id, nombre, usuario, email, tipo, activo "
+                + "FROM usuarios WHERE tipo = 'cliente' AND activo = TRUE "
+                + "ORDER BY nombre";
+        try (Connection con = new ConexionBBDD().abrirConexion();
+             PreparedStatement ps = con.prepareStatement(sql);
+             ResultSet rs = ps.executeQuery()) {
+
+            while (rs.next()) {
+                // La contraseña no se carga porque no se muestra en la tabla
+                lista.add(new Usuario(
+                        rs.getInt("id"),
+                        rs.getString("nombre"),
+                        rs.getString("usuario"),
+                        rs.getString("email"),
+                        "",
+                        rs.getString("tipo"),
+                        rs.getBoolean("activo")));
+            }
+        } catch (SQLException e) {
+            e.printStackTrace();
+        }
+        return lista;
+    }
+
     public ArrayList<Usuario> listarUsuarios() {
         String sql = "SELECT id, nombre, usuario, email, password, tipo, activo FROM usuarios ORDER BY id ASC";
         ArrayList<Usuario> lista = new ArrayList<>();

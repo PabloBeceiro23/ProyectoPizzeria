@@ -6,7 +6,7 @@
 <AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.proyectopizzerias.controllers.pizzasPropietarioController">
    <children>
       <Label layoutX="63.0" layoutY="55.0" text="Gestion de pizzas" />
-      <TableView fx:id="tablaPizzas" layoutX="63.0" layoutY="100.0" prefHeight="222.0" prefWidth="474.0">
+      <TableView fx:id="tablaPizzas" layoutX="63.0" layoutY="100.0" prefHeight="222.0" prefWidth="474.0" AnchorPane.bottomAnchor="78.0" AnchorPane.leftAnchor="63.0" AnchorPane.rightAnchor="63.0" AnchorPane.topAnchor="100.0">
         <columns>
           <TableColumn fx:id="colNombre" prefWidth="75.0" text="Nombre" />
           <TableColumn fx:id="colPrecio" prefWidth="75.0" text="Precio" />
@@ -16,6 +16,6 @@
             <TableView fx:constant="CONSTRAINED_RESIZE_POLICY" />
          </columnResizePolicy>
       </TableView>
-      <Button layoutX="456.0" layoutY="51.0" mnemonicParsing="false" text="Nueva pizza" />
+      <Button layoutX="456.0" layoutY="51.0" mnemonicParsing="false" text="Nueva pizza" AnchorPane.rightAnchor="63.33333333333333" />
    </children>
 </AnchorPane>
