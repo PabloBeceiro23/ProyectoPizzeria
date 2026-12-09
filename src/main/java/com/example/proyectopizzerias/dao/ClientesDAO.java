@@ -1,5 +1,6 @@
 package com.example.proyectopizzerias.dao;
 
+import com.example.proyectopizzerias.model.TopCliente;
 import com.example.proyectopizzerias.model.Usuario;
 import com.example.proyectopizzerias.util.ConexionBBDD;
 
@@ -54,6 +55,31 @@ public class ClientesDAO {
             throw new RuntimeException("Error al listar los usuarios", e);
         }
 
+        return lista;
+    }
+
+    public ArrayList<TopCliente> listarTopClientes() {
+        ArrayList<TopCliente> lista = new ArrayList<>();
+        String sql = "SELECT u.nombre, SUM(p.cantidad) AS total_pizzas "
+                + "FROM pedidos p "
+                + "JOIN usuarios u ON u.id = p.id_usuario "
+                + "GROUP BY u.id, u.nombre "
+                + "ORDER BY total_pizzas DESC, u.nombre "
+                + "LIMIT 5";
+
+        try (Connection con = new ConexionBBDD().abrirConexion();
+             PreparedStatement ps = con.prepareStatement(sql);
+             ResultSet rs = ps.executeQuery()) {
+
+            int posicion = 1;
+            // se recorre el resultado de la query sql y se va creando el arraylist con objetos TopCliente para luego poder mostrarlo
+            // en la tabla de la vista
+             while (rs.next()) {
+                lista.add(new TopCliente(posicion++, rs.getString("nombre"),rs.getInt("total_pizzas")));
+            }
+        } catch (SQLException e) {
+            e.printStackTrace();
+        }
         return lista;
     }
 }
